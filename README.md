@@ -16,27 +16,78 @@
   <a href="https://dl.ncxiaofeng.top"><strong>国内下载与自签源</strong> · dl.ncxiaofeng.top</a>
 </p>
 
----
+<br />
 
-### 代表开源项目
+### `01` · 代表开源作品
 
-| 项目 | 定位与核心特性 | 技术栈 | 入口 |
-| :--- | :--- | :--- | :--- |
-| **[冻小梨 · CampusPocket](https://github.com/ncxiaofeng/CampusPocket)** | 东华理工大学纯本地双端校园助手（Android 原生 + iOS 自签），AGSL 液态玻璃折射底栏、动态实景天气、课表/成绩/校园卡/电费/U净/798/学习通一站式聚合，凭证本机强加密 | `Kotlin` `Compose` `Flutter` `AGSL` | [官网](https://ecut.app.ncxiaofeng.top) · [Releases](https://github.com/ncxiaofeng/CampusPocket/releases) |
-| **[雀鸣 · Queming](https://github.com/ncxiaofeng/queming)** | 国风木刻版画风本地联机棋牌合集，涵盖斗地主、四川血战 / 广东推倒胡 / 红中麻将、跑得快等 8 大玩法，支持局域网自动搜房与蓝牙直连 | `Kotlin` `Android Native` `LAN / BT` | [Releases](https://github.com/ncxiaofeng/queming/releases/latest) |
-| **[小秋记账 · XiaoQiuLedger](https://github.com/ncxiaofeng/XiaoQiuLedger)** | 极简个人复式记账工具，坚持数据归属个人：本地分片存储 + WebDAV 私有同步、微信 XLSX 账单解析与信用卡双腿流向校验 | `JavaScript` `微信小程序` `WebDAV` | [仓库](https://github.com/ncxiaofeng/XiaoQiuLedger) |
-| **[AutoStakkert4_cn](https://github.com/ncxiaofeng/AutoStakkert4_cn)** | 天文行星叠加软件 AutoStakkert!4 的自动化汉化补丁与工具链 | `Python` `逆向 / 汉化` | [仓库](https://github.com/ncxiaofeng/AutoStakkert4_cn) |
-| **[dl-ncxiaofeng](https://github.com/ncxiaofeng/dl-ncxiaofeng)** | 冻小梨与雀鸣的国内高速分发页及 AltStore / SideStore iOS 自签源站 | `HTML` `GitHub Actions` `COS` | [访问](https://dl.ncxiaofeng.top) |
+<p align="center">
+  <a href="https://github.com/ncxiaofeng/CampusPocket">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-campuspocket-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-campuspocket-light.svg" />
+      <img alt="冻小梨 CampusPocket" src="./assets/card-campuspocket-light.svg" width="100%" />
+    </picture>
+  </a>
+</p>
 
-> 其余非开源 / 私人运行项目（微信原生日语背单词小程序 **「霓虹小虫」**、边缘计算 PWA **小快递柜** 等）均收录于 [ncxiaofeng.top](https://ncxiaofeng.top)。
+<p align="center">
+  <a href="https://github.com/ncxiaofeng/queming">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-queming-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-queming-light.svg" />
+      <img alt="雀鸣 Queming" src="./assets/card-queming-light.svg" width="49%" />
+    </picture>
+  </a>
+  &nbsp;
+  <a href="https://github.com/ncxiaofeng/XiaoQiuLedger">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-xiaoqiu-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-xiaoqiu-light.svg" />
+      <img alt="小秋记账 XiaoQiuLedger" src="./assets/card-xiaoqiu-light.svg" width="49%" />
+    </picture>
+  </a>
+</p>
 
----
+<p align="center">
+  <a href="https://github.com/ncxiaofeng/AutoStakkert4_cn">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-autostakkert-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-autostakkert-light.svg" />
+      <img alt="AutoStakkert4_cn" src="./assets/card-autostakkert-light.svg" width="49%" />
+    </picture>
+  </a>
+  &nbsp;
+  <a href="https://github.com/ncxiaofeng/dl-ncxiaofeng">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-dl-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-dl-light.svg" />
+      <img alt="dl-ncxiaofeng" src="./assets/card-dl-light.svg" width="49%" />
+    </picture>
+  </a>
+</p>
 
-### 专注方向
+> 其余非开源 / 私人运行项目（微信原生日语背单词小程序 **「霓虹小虫」**、零服务器文件互传 **小快递柜** 等）均收录于 [ncxiaofeng.top](https://ncxiaofeng.top)。
 
-| 领域 | 常用技术与实践 |
-| :--- | :--- |
-| **原生移动端** | `Kotlin` · `Jetpack Compose` · `AGSL RuntimeShader` · 本地加密存储与系统级交互 |
-| **跨端与小程序** | `Flutter` (iOS 自签构建) · 零依赖原生微信小程序 · 轻量离线算法 |
-| **边缘与 Web** | `React` · `TypeScript` · `Cloudflare Workers / Pages / D1 / KV` · `PWA` |
-| **自动化与工具链** | `Python` · `GitHub Actions` · 自动化发布流水线与软件本地化 |
+<br />
+
+### `02` · 专注方向与技术栈
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
+    <img alt="专注方向与技术栈" src="./assets/stack-light.svg" width="100%" />
+  </picture>
+</p>
+
+<br />
+
+### `03` · 贡献脉冲
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ncxiaofeng/ncxiaofeng/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ncxiaofeng/ncxiaofeng/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/ncxiaofeng/ncxiaofeng/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
+</p>

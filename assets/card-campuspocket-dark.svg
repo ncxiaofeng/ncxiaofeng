@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="156" viewBox="0 0 840 156" role="img" aria-label="冻小梨 CampusPocket (dark)">
+  <defs>
+    <clipPath id="clip-feat-dark">
+      <rect x="0.5" y="0.5" width="839" height="155" rx="18" ry="18" />
+    </clipPath>
+    <linearGradient id="feat-bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#121826" />
+      <stop offset="100%" stop-color="#0D121D" />
+    </linearGradient>
+    <radialGradient id="feat-glow-dark" cx="8%" cy="14%" r="55%">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.18" />
+      <stop offset="65%" stop-color="#60A5FA" stop-opacity="0.03" />
+      <stop offset="100%" stop-color="#60A5FA" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="feat-rim-dark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.26" />
+      <stop offset="45%" stop-color="#94A3B8" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.08" />
+    </linearGradient>
+    <linearGradient id="feat-spec-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="25%" stop-color="#FFFFFF" stop-opacity="0.36" />
+      <stop offset="75%" stop-color="#FFFFFF" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#clip-feat-dark)">
+    <rect x="0" y="0" width="840" height="156" fill="url(#feat-bg-dark)" />
+    <rect x="0" y="0" width="840" height="156" fill="url(#feat-glow-dark)" />
+    <line x1="24" y1="1.2" x2="816" y2="1.2" stroke="url(#feat-spec-dark)" stroke-width="1" />
+
+    <!-- Top meta row -->
+    <text x="28" y="34" fill="#60A5FA" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" letter-spacing="0.6">[ 01 · FLAGSHIP ]</text>
+
+    <rect x="150" y="19" width="112" height="22" rx="11" fill="#064E3B" fill-opacity="0.42" stroke="#34D399" stroke-opacity="0.32" stroke-width="1" />
+    <circle cx="163" cy="30" r="3.2" fill="#34D399" />
+    <text x="172" y="34" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600">LIVE · v0.7.10</text>
+
+    <!-- Right action hint -->
+    <text x="812" y="34" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" text-anchor="end">github.com/ncxiaofeng/CampusPocket ↗</text>
+
+    <!-- Title & description -->
+    <text x="28" y="68" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700">冻小梨 · CampusPocket</text>
+    <text x="28" y="95" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13">东华理工大学纯本地双端校园助手（Android 原生 + iOS 自签）· AGSL 液态玻璃折射底栏、动态实景天气、课表/成绩/电费/校园卡一站聚合</text>
+
+    <!-- Pills -->
+    <g>
+      <rect x="28" y="114" width="131" height="24" rx="12.0" fill="#1B2436" fill-opacity="0.78" stroke="#94A3B8" stroke-opacity="0.22" stroke-width="1" />
+      <text x="93.5" y="130.1" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" text-anchor="middle">Kotlin / Compose</text>
+      <rect x="167" y="114" width="97" height="24" rx="12.0" fill="#1B2436" fill-opacity="0.78" stroke="#94A3B8" stroke-opacity="0.22" stroke-width="1" />
+      <text x="215.5" y="130.1" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" text-anchor="middle">Flutter iOS</text>
+      <rect x="272" y="114" width="102" height="24" rx="12.0" fill="#1B2436" fill-opacity="0.78" stroke="#94A3B8" stroke-opacity="0.22" stroke-width="1" />
+      <text x="323.0" y="130.1" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" text-anchor="middle">AGSL 液态玻璃</text>
+      <rect x="382" y="114" width="80" height="24" rx="12.0" fill="#1B2436" fill-opacity="0.78" stroke="#94A3B8" stroke-opacity="0.22" stroke-width="1" />
+      <text x="422.0" y="130.1" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" text-anchor="middle">纯本地加密</text>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="839" height="155" rx="18" ry="18" fill="none" stroke="url(#feat-rim-dark)" stroke-width="1" />
+</svg>
