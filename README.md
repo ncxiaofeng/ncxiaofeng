@@ -11,6 +11,10 @@
 <p align="center">
   <a href="https://ncxiaofeng.top"><strong>个人主页</strong> · ncxiaofeng.top</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://tools.ncxiaofeng.top"><strong>小枫工具箱</strong> · tools.ncxiaofeng.top</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://play.ncxiaofeng.top"><strong>小枫游乐场</strong> · play.ncxiaofeng.top</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://ecut.app.ncxiaofeng.top"><strong>冻小梨官网</strong> · ecut.app</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://dl.ncxiaofeng.top"><strong>国内下载与自签源</strong> · dl.ncxiaofeng.top</a>
@@ -70,7 +74,39 @@
 
 <br />
 
-### `02` · 专注方向与技术栈
+### `02` · 在线 Web 应用
+
+<p align="center">
+  <a href="https://tools.ncxiaofeng.top">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-fengtools-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-fengtools-light.svg" />
+      <img alt="小枫工具箱 FengTools" src="./assets/card-fengtools-light.svg" width="100%" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://play.ncxiaofeng.top">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-arcade-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-arcade-light.svg" />
+      <img alt="小枫游乐场 Arcade" src="./assets/card-arcade-light.svg" width="49%" />
+    </picture>
+  </a>
+  &nbsp;
+  <a href="https://kr.ncxiaofeng.top">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-nanhan-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-nanhan-light.svg" />
+      <img alt="南韩小虫 韩语学习 PWA" src="./assets/card-nanhan-light.svg" width="49%" />
+    </picture>
+  </a>
+</p>
+
+<br />
+
+### `03` · 专注方向与技术栈
 
 <p align="center">
   <picture>
@@ -82,7 +118,7 @@
 
 <br />
 
-### `03` · 贡献脉冲
+### `04` · 贡献脉冲
 
 <p align="center">
   <picture>

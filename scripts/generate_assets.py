@@ -454,6 +454,76 @@ def render_stack_matrix(mode: str) -> str:
 '''
 
 
+def render_featured_tools_card(mode: str) -> str:
+    t = THEMES[mode]
+    glow_op = "0.18" if mode == "dark" else "0.10"
+    pills_svg = render_pills(
+        ["React 19", "53 款工具", "EXIF 摄影水印", "Cloudflare D1 / Edge"],
+        x_start=28,
+        y=114,
+        t=t,
+        height=24,
+        font_size=11,
+        gap=8,
+    )
+
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="840" height="156" viewBox="0 0 840 156" role="img" aria-label="小枫工具箱 FengTools ({mode})">
+  <defs>
+    <clipPath id="clip-feat-tools-{mode}">
+      <rect x="0.5" y="0.5" width="839" height="155" rx="18" ry="18" />
+    </clipPath>
+    <linearGradient id="feat-tools-bg-{mode}" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="{t["bg0"]}" />
+      <stop offset="100%" stop-color="{t["bg1"]}" />
+    </linearGradient>
+    <radialGradient id="feat-tools-glow-{mode}" cx="8%" cy="14%" r="55%">
+      <stop offset="0%" stop-color="{t["accent"]}" stop-opacity="{glow_op}" />
+      <stop offset="65%" stop-color="{t["accent"]}" stop-opacity="0.03" />
+      <stop offset="100%" stop-color="{t["accent"]}" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="feat-tools-rim-{mode}" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="{t["rim_top"]}" stop-opacity="{t["rim_top_op"]}" />
+      <stop offset="45%" stop-color="{t["rim_mid"]}" stop-opacity="{t["rim_mid_op"]}" />
+      <stop offset="100%" stop-color="{t["rim_bot"]}" stop-opacity="{t["rim_bot_op"]}" />
+    </linearGradient>
+    <linearGradient id="feat-tools-spec-{mode}" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="25%" stop-color="#FFFFFF" stop-opacity="{t["specular_op"]}" />
+      <stop offset="75%" stop-color="#FFFFFF" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#clip-feat-tools-{mode})">
+    <rect x="0" y="0" width="840" height="156" fill="url(#feat-tools-bg-{mode})" />
+    <rect x="0" y="0" width="840" height="156" fill="url(#feat-tools-glow-{mode})" />
+    <line x1="24" y1="1.2" x2="816" y2="1.2" stroke="url(#feat-tools-spec-{mode})" stroke-width="1" />
+
+    <!-- Top meta row -->
+    <text x="28" y="34" fill="{t["accent"]}" font-family="{FONT_MONO}" font-size="10.5" font-weight="600" letter-spacing="0.6">[ 06 · WEB SUITE ]</text>
+
+    <rect x="164" y="19" width="110" height="22" rx="11" fill="{t["badge_bg"]}" fill-opacity="{t["badge_bg_op"]}" stroke="{t["badge_stroke"]}" stroke-opacity="{t["badge_stroke_op"]}" stroke-width="1" />
+    <circle cx="177" cy="30" r="3.2" fill="{t["emerald"]}" />
+    <text x="186" y="34" fill="{t["badge_text"]}" font-family="{FONT_MONO}" font-size="10.5" font-weight="600">NEW · 53 TOOLS</text>
+
+    <!-- Right action hint -->
+    <text x="812" y="34" fill="{t["text_muted"]}" font-family="{FONT_MONO}" font-size="11" text-anchor="end">tools.ncxiaofeng.top ↗</text>
+
+    <!-- Title & description -->
+    <text x="28" y="68" fill="{t["text_primary"]}" font-family="{FONT_SANS}" font-size="20" font-weight="700">小枫工具箱 · FengTools</text>
+    <text x="28" y="95" fill="{t["text_secondary"]}" font-family="{FONT_SANS}" font-size="13">即开即用的全能在线工具箱 · 旗舰 EXIF 摄影相框水印（52 官方品牌标 + MozJPEG 无损）、图片/PDF/开发工具与实时天气汇率热闻</text>
+
+    <!-- Pills -->
+    <g>
+      {pills_svg}
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="839" height="155" rx="18" ry="18" fill="none" stroke="url(#feat-tools-rim-{mode})" stroke-width="1" />
+</svg>
+'''
+
+
 def main() -> None:
     bento_specs = [
         (
@@ -496,11 +566,32 @@ def main() -> None:
             ["HTML", "AltStore 源", "COS 同步"],
             "dl.ncxiaofeng.top",
         ),
+        (
+            "card-arcade",
+            "[ 07 · WEB ARCADE ]",
+            "blue",
+            "小枫游乐场 · Arcade",
+            "即开即玩的在线桌游与街机合集，涵盖 UNO、台球、",
+            "气垫球、阿瓦隆与 29 款图文玩法教程，移动端深度适配。",
+            ["React", "联机桌游", "PWA"],
+            "play.ncxiaofeng.top",
+        ),
+        (
+            "card-nanhan",
+            "[ 08 · KOREAN PWA ]",
+            "rose",
+            "南韩小虫 · 韩语学习",
+            "面向中文母语者的韩语学习 PWA，集成 KRDict 官方词库、",
+            "SRS 间隔重复复习与 Cloudflare D1 跨端云同步。",
+            ["React 19", "KRDict", "D1 同步"],
+            "kr.ncxiaofeng.top",
+        ),
     ]
 
     for mode in ("dark", "light"):
         (OUT_DIR / f"banner-{mode}.svg").write_text(render_banner(mode), encoding="utf-8")
         (OUT_DIR / f"card-campuspocket-{mode}.svg").write_text(render_featured_card(mode), encoding="utf-8")
+        (OUT_DIR / f"card-fengtools-{mode}.svg").write_text(render_featured_tools_card(mode), encoding="utf-8")
         (OUT_DIR / f"stack-{mode}.svg").write_text(render_stack_matrix(mode), encoding="utf-8")
         for stem, tag, accent, title, l1, l2, pills, meta in bento_specs:
             svg = render_bento_card(stem, mode, tag, accent, title, l1, l2, pills, meta)
