@@ -458,7 +458,7 @@ def render_featured_tools_card(mode: str) -> str:
     t = THEMES[mode]
     glow_op = "0.18" if mode == "dark" else "0.10"
     pills_svg = render_pills(
-        ["React 19", "53 款工具", "EXIF 摄影水印", "Cloudflare D1 / Edge"],
+        ["React 19", "59 款工具", "EXIF 摄影水印", "Cloudflare D1 / Edge"],
         x_start=28,
         y=114,
         t=t,
@@ -504,7 +504,7 @@ def render_featured_tools_card(mode: str) -> str:
 
     <rect x="164" y="19" width="110" height="22" rx="11" fill="{t["badge_bg"]}" fill-opacity="{t["badge_bg_op"]}" stroke="{t["badge_stroke"]}" stroke-opacity="{t["badge_stroke_op"]}" stroke-width="1" />
     <circle cx="177" cy="30" r="3.2" fill="{t["emerald"]}" />
-    <text x="186" y="34" fill="{t["badge_text"]}" font-family="{FONT_MONO}" font-size="10.5" font-weight="600">NEW · 53 TOOLS</text>
+    <text x="186" y="34" fill="{t["badge_text"]}" font-family="{FONT_MONO}" font-size="10.5" font-weight="600">NEW · 59 TOOLS</text>
 
     <!-- Right action hint -->
     <text x="812" y="34" fill="{t["text_muted"]}" font-family="{FONT_MONO}" font-size="11" text-anchor="end">tools.ncxiaofeng.top ↗</text>
@@ -571,9 +571,9 @@ def main() -> None:
             "[ 07 · WEB ARCADE ]",
             "blue",
             "小枫游乐场 · Arcade",
-            "即开即玩的在线桌游与街机合集，涵盖 UNO、台球、",
-            "气垫球、阿瓦隆与 29 款图文玩法教程，移动端深度适配。",
-            ["React", "联机桌游", "PWA"],
+            "即开即玩的在线桌游、童年经典街机与 2D 生存合集，",
+            "涵盖 UNO、阿瓦隆、滑雪/塔防/跑酷/水世界等 36 款游戏。",
+            ["React", "36 款游戏", "PWA"],
             "play.ncxiaofeng.top",
         ),
         (
@@ -582,7 +582,7 @@ def main() -> None:
             "rose",
             "南韩小虫 · 韩语学习",
             "面向中文母语者的韩语学习 PWA，集成 KRDict 官方词库、",
-            "SRS 间隔重复复习与 Cloudflare D1 跨端云同步。",
+            "四十音描红、六大音变活用专项与 Cloudflare D1 云同步。",
             ["React 19", "KRDict", "D1 同步"],
             "kr.ncxiaofeng.top",
         ),

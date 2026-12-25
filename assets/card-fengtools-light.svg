@@ -35,7 +35,7 @@
 
     <rect x="164" y="19" width="110" height="22" rx="11" fill="#ECFDF5" fill-opacity="0.95" stroke="#A7F3D0" stroke-opacity="0.9" stroke-width="1" />
     <circle cx="177" cy="30" r="3.2" fill="#059669" />
-    <text x="186" y="34" fill="#047857" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600">NEW · 53 TOOLS</text>
+    <text x="186" y="34" fill="#047857" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600">NEW · 59 TOOLS</text>
 
     <!-- Right action hint -->
     <text x="812" y="34" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" text-anchor="end">tools.ncxiaofeng.top ↗</text>
@@ -49,7 +49,7 @@
       <rect x="28" y="114" width="76" height="24" rx="12.0" fill="#FFFFFF" fill-opacity="0.94" stroke="#CBD5E1" stroke-opacity="0.85" stroke-width="1" />
       <text x="66.0" y="130.1" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" text-anchor="middle">React 19</text>
       <rect x="112" y="114" width="77" height="24" rx="12.0" fill="#FFFFFF" fill-opacity="0.94" stroke="#CBD5E1" stroke-opacity="0.85" stroke-width="1" />
-      <text x="150.5" y="130.1" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" text-anchor="middle">53 款工具</text>
+      <text x="150.5" y="130.1" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" text-anchor="middle">59 款工具</text>
       <rect x="197" y="114" width="102" height="24" rx="12.0" fill="#FFFFFF" fill-opacity="0.94" stroke="#CBD5E1" stroke-opacity="0.85" stroke-width="1" />
       <text x="248.0" y="130.1" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" text-anchor="middle">EXIF 摄影水印</text>
       <rect x="307" y="114" width="158" height="24" rx="12.0" fill="#FFFFFF" fill-opacity="0.94" stroke="#CBD5E1" stroke-opacity="0.85" stroke-width="1" />

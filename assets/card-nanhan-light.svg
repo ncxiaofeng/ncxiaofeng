@@ -35,7 +35,7 @@
 
     <text x="22" y="57" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="16.5" font-weight="700">南韩小虫 · 韩语学习</text>
     <text x="22" y="78" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12">面向中文母语者的韩语学习 PWA，集成 KRDict 官方词库、</text>
-    <text x="22" y="95" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12">SRS 间隔重复复习与 Cloudflare D1 跨端云同步。</text>
+    <text x="22" y="95" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12">四十音描红、六大音变活用专项与 Cloudflare D1 云同步。</text>
 
     <g>
       <rect x="22" y="104" width="76" height="23" rx="11.5" fill="#FFFFFF" fill-opacity="0.94" stroke="#CBD5E1" stroke-opacity="0.85" stroke-width="1" />
