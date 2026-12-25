@@ -249,7 +249,7 @@ def render_banner(mode: str) -> str:
       <text x="79" y="105" fill="{t["text_secondary"]}" font-family="{FONT_MONO}" font-size="10.5" text-anchor="middle">CliffKo · Indie Dev</text>
 
       <line x1="20" y1="120" x2="138" y2="120" stroke="{t["divider"]}" stroke-opacity="{t["divider_op"]}" stroke-width="1" />
-      <text x="79" y="138" fill="{t["accent"]}" font-family="{FONT_MONO}" font-size="10" font-weight="600" text-anchor="middle">LATEST · v0.7.10</text>
+      <text x="79" y="138" fill="{t["accent"]}" font-family="{FONT_MONO}" font-size="10" font-weight="600" text-anchor="middle">LATEST · v0.8.0</text>
     </g>
   </g>
 
@@ -306,9 +306,9 @@ def render_featured_card(mode: str) -> str:
     <!-- Top meta row -->
     <text x="28" y="34" fill="{t["blue"]}" font-family="{FONT_MONO}" font-size="10.5" font-weight="600" letter-spacing="0.6">[ 01 · FLAGSHIP ]</text>
 
-    <rect x="150" y="19" width="112" height="22" rx="11" fill="{t["badge_bg"]}" fill-opacity="{t["badge_bg_op"]}" stroke="{t["badge_stroke"]}" stroke-opacity="{t["badge_stroke_op"]}" stroke-width="1" />
+    <rect x="150" y="19" width="106" height="22" rx="11" fill="{t["badge_bg"]}" fill-opacity="{t["badge_bg_op"]}" stroke="{t["badge_stroke"]}" stroke-opacity="{t["badge_stroke_op"]}" stroke-width="1" />
     <circle cx="163" cy="30" r="3.2" fill="{t["emerald"]}" />
-    <text x="172" y="34" fill="{t["badge_text"]}" font-family="{FONT_MONO}" font-size="10.5" font-weight="600">LIVE · v0.7.10</text>
+    <text x="172" y="34" fill="{t["badge_text"]}" font-family="{FONT_MONO}" font-size="10.5" font-weight="600">LIVE · v0.8.0</text>
 
     <!-- Right action hint -->
     <text x="812" y="34" fill="{t["text_muted"]}" font-family="{FONT_MONO}" font-size="11" text-anchor="end">github.com/ncxiaofeng/CampusPocket ↗</text>
