@@ -399,7 +399,7 @@ def render_stack_matrix(mode: str) -> str:
         ("01 / MOBILE", "原生移动端", "accent", ["Kotlin · Jetpack Compose", "AGSL RuntimeShader", "本地强加密 · 系统级交互"]),
         ("02 / CROSS", "跨端与小程序", "emerald", ["Flutter (iOS 自签构建)", "零依赖原生微信小程序", "SRS 记忆 · 离线压缩引擎"]),
         ("03 / EDGE", "边缘计算与 Web", "blue", ["React 19 · TypeScript", "Cloudflare Workers / D1", "Cloudflare KV · PWA"]),
-        ("04 / CRAFT", "工程与工具链", "rose", ["Python · 逆向与汉化", "GitHub Actions 流水线", "腾讯云 COS · 自动化分发"]),
+        ("04 / CRAFT", "工程与工具链", "rose", ["Python · 逆向与汉化", "GitHub Actions 流水线", "Cloudflare R2 · 自动分发"]),
     ]
 
     col_svgs = []
@@ -563,7 +563,7 @@ def main() -> None:
             "dl-ncxiaofeng",
             "冻小梨与雀鸣国内高速下载页及 AltStore / SideStore",
             "iOS 自签源站，接入 GitHub Actions 自动同步发布。",
-            ["HTML", "AltStore 源", "COS 同步"],
+            ["HTML", "AltStore 源", "R2 + EO 同步"],
             "dl.ncxiaofeng.top",
         ),
         (
